@@ -1,6 +1,6 @@
-# Gaurav Mankele
-
-**AI Product · Analytics · IIT Bombay '27**
+<p align="center">
+  <img src="banner.svg" alt="Gaurav Mankele. AI Product, Analytics, Product Management. Third-year at IIT Bombay." width="100%">
+</p>
 
 Third-year Chemical Engineering undergrad at IIT Bombay, with a minor in Machine Intelligence and Data Science (CMInDS). CPI 8.93. I ship product feature proposals as live web artefacts, build small AI tools that I actually use, and write Python that quietly runs on a schedule.
 

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Gaurav Mankele. AI Product, Analytics, Product Management. Third-year at IIT Bombay.">
+  <defs>
+    <radialGradient id="bg" cx="22%" cy="35%" r="90%">
+      <stop offset="0%" stop-color="#1B2A47"/>
+      <stop offset="55%" stop-color="#0F1B33"/>
+      <stop offset="100%" stop-color="#070D1C"/>
+    </radialGradient>
+    <linearGradient id="amber" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#F4A261"/>
+      <stop offset="100%" stop-color="#E76F51"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+    <style>
+      .serif  { font-family: "Iowan Old Style", "Charter", "Georgia", "Times New Roman", serif; }
+      .sans   { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .mono   { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      .name   { fill: #F8FAFC; font-weight: 600; letter-spacing: -1.5px; }
+      .lede   { fill: #CBD5E1; }
+      .eyebrow{ fill: #94A3B8; letter-spacing: 3px; text-transform: uppercase; }
+      .accent { fill: url(#amber); }
+      .muted  { fill: #64748B; }
+      .repo   { fill: #94A3B8; }
+    </style>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <rect width="1280" height="400" fill="url(#grid)"/>
+
+  <!-- thin accent bar, top left -->
+  <rect x="80" y="80" width="48" height="3" fill="url(#amber)" rx="1.5"/>
+
+  <!-- eyebrow -->
+  <text class="sans eyebrow" x="80" y="118" font-size="13" font-weight="500">
+    AI PRODUCT  ·  ANALYTICS  ·  PRODUCT MANAGEMENT
+  </text>
+
+  <!-- name -->
+  <text class="serif name" x="78" y="208" font-size="88">
+    Gaurav Mankele
+  </text>
+
+  <!-- lede line 1 -->
+  <text class="sans lede" x="80" y="252" font-size="20" font-weight="400">
+    Third-year at IIT Bombay. CMInDS minor in Machine Intelligence and Data Science.
+  </text>
+
+  <!-- lede line 2 with accent -->
+  <text class="sans lede" x="80" y="282" font-size="20" font-weight="400">
+    I write product proposals on weekends and ship them as
+    <tspan class="accent" font-weight="600">live demos</tspan>.
+  </text>
+
+  <!-- bottom rule -->
+  <line x1="80" y1="328" x2="1200" y2="328" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- repo names strip -->
+  <text class="mono repo" x="80" y="358" font-size="13" letter-spacing="0.5">
+    product-proposals  ·  llm-evals-pm  ·  intraday-playbook  ·  fitness-photo-calorie  ·  outreach-engine
+  </text>
+
+  <!-- small URL bottom right -->
+  <text class="mono muted" x="1200" y="358" font-size="13" text-anchor="end" letter-spacing="0.5">
+    github.com/Gaurav-UwU
+  </text>
+</svg>
